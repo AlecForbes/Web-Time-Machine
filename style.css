@@ -20,5 +20,17 @@ h1 {
 
 body{
     background-image: url("images/banner.jpg");
-    z-index: -1; /*Keep behind content*/
+    z-index: 10; /*Keep behind content*/
+}
+
+.sidebar{
+    margin: 0;
+    padding: 0;
+    width: 250px;
+    background-image: repeating-linear-gradient(45deg, yellow, blue 20%), url("images/banner.jpg");
+    overflow: auto;
+    height: 40%;
+    position: fixed;
+    float: left;
+    opacity: 20%;
 }
