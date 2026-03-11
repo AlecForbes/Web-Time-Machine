@@ -1,0 +1,24 @@
+nav {
+    color: burlywood;
+    font-size: 16px;
+    border-radius: 5px;
+    border-right-style: ridge;
+    border-right-width: 20px;
+    border-right-color: cadetblue;
+}
+
+.banner{
+    background-image: repeating-linear-gradient(45deg, yellow, blue 20%), url("images/banner.jpg");
+    height: 50%;
+    background-size: cover;
+    position: relative;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+body{
+    background-image: url("images/banner.jpg");
+    z-index: -1; /*Keep behind content*/
+}
